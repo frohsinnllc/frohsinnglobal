@@ -45,7 +45,7 @@
   </div>
 
   <script>
-    const WORKER = '__WORKER_URL__';
+    const WORKER = 'https://slashprompt-license.frohsinnllc.workers.dev';
     const sid = new URLSearchParams(location.search).get('session_id');
     const $ = (id) => document.getElementById(id);
     function show(which) { ['loading','result','error'].forEach((s) => $(s).classList.toggle('hidden', s !== which)); }
