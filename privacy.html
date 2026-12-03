@@ -10,18 +10,19 @@
   <div class="max-w-4xl mx-auto p-8">
     <h1 class="text-3xl font-bold mb-6">Privacy Policy</h1>
 
-    <p class="mb-4">Frohsinn LLC respects your privacy and complies with applicable data protection laws (including GDPR for EU visitors).</p>
+    <p class="mb-4">Frohsinn LLC (Wyoming, USA; contact address in Frankfurt am Main, Germany) respects your privacy and complies with applicable data protection laws (including GDPR for EU visitors). Controller: Frohsinn LLC, Eckenheimer Landstraße 124, 60318 Frankfurt am Main, Germany, <a href="mailto:mail@frohsinnglobal.com" class="text-blue-600">mail@frohsinnglobal.com</a>.</p>
 
-    <h2 class="text-xl font-semibold mt-6 mb-2">1. Data Collection</h2>
-    <p class="mb-4">This website does not use cookies, analytics, or tracking scripts.  
-    We only collect personal data you provide voluntarily when contacting us by email.</p>
+    <h2 class="text-xl font-semibold mt-6 mb-2">1. This website</h2>
+    <p class="mb-4">We do not run cookies, analytics or tracking scripts of our own. Some pages load third-party resources (for example Tailwind CSS and Font Awesome from their content delivery networks); your browser sends your IP address to those providers when it fetches them. We only collect personal data you send us voluntarily, for example by email, and use it solely to answer you.</p>
 
-    <h2 class="text-xl font-semibold mt-6 mb-2">2. Data Usage</h2>
-    <p class="mb-4">Your data is used solely for communication and providing requested services.  
-    We do not share data with third parties.</p>
+    <h2 class="text-xl font-semibold mt-6 mb-2" id="slashprompt">2. SlashPrompt browser extension</h2>
+    <p class="mb-2"><b>Prompts and settings stay on your device.</b> The extension stores your prompts, folders, settings and (if you buy Pro) your license key in your browser's local extension storage (<code>chrome.storage.local</code>). We do not receive, see or store your prompts. The extension contains no analytics or telemetry and makes no network requests of its own. It only runs on ChatGPT, Gemini and Perplexity pages, where it reads the text field you type "/" into so it can insert your prompt. That text is not sent anywhere by the extension. Checking a license key happens offline inside the extension.</p>
+    <p class="mb-2"><b>Buying Pro involves external services.</b> The "Upgrade" links open our pricing page and a Stripe Checkout page. Payment is processed by Stripe; Stripe collects your email address, payment details and other checkout data under its own privacy policy and is responsible for that processing. We do not receive your card details.</p>
+    <p class="mb-2"><b>License key delivery.</b> After payment, the thank-you page sends the Stripe checkout session ID to our license service (a Cloudflare Worker at slashprompt-license.frohsinnllc.workers.dev). The service asks Stripe whether the session was paid, reads the buyer's email address from that session, signs it into a license key and returns the key and email to your browser. Our code does not write this data to a database or log; Cloudflare, as hosting provider, processes technical request data (such as IP address) to operate the service. Stripe keeps the purchase record (including your email) so we can look up purchases and resend a lost key if you email us.</p>
+    <p class="mb-4">Legal bases: performance of the contract (license delivery, Art. 6(1)(b) GDPR) and legitimate interests in running and securing the service (Art. 6(1)(f) GDPR). You can request access, correction or deletion by email; data held by Stripe and Cloudflare is also subject to their policies.</p>
 
-    <h2 class="text-xl font-semibold mt-6 mb-2">3. Data Storage</h2>
-    <p class="mb-4">No personal data is stored on this website. Emails are processed exclusively via your chosen provider.</p>
+    <h2 class="text-xl font-semibold mt-6 mb-2">3. Recipients</h2>
+    <p class="mb-4">We do not sell personal data. Recipients are limited to our service providers: Stripe (payments), Cloudflare (hosting of the license service and, where applicable, website delivery), GitHub (website hosting) and your email provider for correspondence.</p>
 
     <h2 class="text-xl font-semibold mt-6 mb-2">4. Contact</h2>
     <p>If you have questions about data protection, contact us:<br>
